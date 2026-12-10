@@ -91,9 +91,19 @@ pnpm install && pnpm run dev
 
 `admin` 用户和其他工作人员一样，还需要输入一次性验证码。请将开发密钥 `JBSWY3DPEHPK3PXP` 添加到身份验证器应用中，然后输入其显示的验证码。
 
-**列表将为空。** 演示数据中没有人员，因为患者和工作人员保存在 `person-service` 和 `worker-service` 中，它们是独立的项目。
+**列表一开始是空的。** 演示数据中没有人员，因为患者和工作人员保存在 `person-service` 和 `worker-service` 中，它们是独立的项目。下一步会添加一个预约。
 
-## 第 9 步：关闭
+## 第 9 步：预约第一个号
+
+在项目文件夹中打开一个新终端，运行以下命令。需要安装 `jq`。如果您在第 3 步为 Keycloak 选择了其他端口，请在此处使用该端口。
+
+```sh
+KEYCLOAK_URL=http://localhost:8180 patient-administration-system-with-rust/demo-appointment.sh
+```
+
+该脚本会创建一个一周后的空闲时段，为测试用户 `patient` 预约，并记录患者页面所要求的身份核验。重新加载页面：`patient` 可在**我的预约**下看到该预约，`admin` 可在**预约**和**日程安排**下看到。[首次预约教程](repo:docs/tutorials/first-appointment.md)解释了每一次调用。
+
+## 第 10 步：关闭
 
 在每个终端中按 `Ctrl` 和 `C` 停止程序，然后停止配套服务：
 

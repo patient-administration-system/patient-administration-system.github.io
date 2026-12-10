@@ -91,9 +91,19 @@ Agorwch <http://localhost:5173> a mewngofnodwch gydag un o'r defnyddwyr prawf:
 
 Gofynnir hefyd i'r defnyddiwr `admin` am god un-tro, fel pob aelod o staff. Ychwanegwch yr allwedd ddatblygu `JBSWY3DPEHPK3PXP` at ap dilysu, a rhowch y cod y mae'n ei ddangos.
 
-**Bydd y rhestrau'n wag.** Nid oes pobl yn y data enghreifftiol, gan y cedwir cleifion a staff yn `person-service` a `worker-service`, sy'n brosiectau ar wahân.
+**Mae'r rhestrau'n wag i ddechrau.** Nid oes pobl yn y data enghreifftiol, gan y cedwir cleifion a staff yn `person-service` a `worker-service`, sy'n brosiectau ar wahân. Mae'r cam nesaf yn ychwanegu un apwyntiad.
 
-## Cam 9: Cau i lawr
+## Cam 9: Trefnu apwyntiad cyntaf
+
+Agorwch derfynell newydd yn ffolder y prosiect a rhedwch y canlynol. Mae angen `jq`. Os dewisoch borth arall ar gyfer Keycloak yng ngham 3, defnyddiwch ef yma.
+
+```sh
+KEYCLOAK_URL=http://localhost:8180 patient-administration-system-with-rust/demo-appointment.sh
+```
+
+Mae'r sgript yn creu un slot rhydd wythnos o heddiw, yn ei drefnu ar gyfer y defnyddiwr prawf `patient`, ac yn cofnodi'r gwiriad hunaniaeth y mae tudalennau'r claf yn gofyn amdano. Ail-lwythwch y dudalen: mae `patient` yn gweld yr apwyntiad o dan **Fy apwyntiadau**, ac mae `admin` yn ei weld o dan **Apwyntiadau** ac **Amserlen**. Mae'r [tiwtorial apwyntiad cyntaf](repo:docs/tutorials/first-appointment.md) yn esbonio pob galwad.
+
+## Cam 10: Cau i lawr
 
 Pwyswch `Ctrl` ac `C` ym mhob terfynell i atal y rhaglenni, yna ataliwch y gwasanaethau ategol:
 

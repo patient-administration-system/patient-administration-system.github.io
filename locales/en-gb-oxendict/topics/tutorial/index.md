@@ -90,9 +90,19 @@ Open <http://localhost:5173> and sign in as one of the test users:
 
 The `admin` user is also asked for a one-time code, as staff are. Add the development key `JBSWY3DPEHPK3PXP` to an authenticator app, and enter the code it shows.
 
-**The lists will be empty.** The demo data contains no people, because patients and staff are held in `person-service` and `worker-service`, which are separate projects.
+**The lists start empty.** The demo data contains no people, because patients and staff are held in `person-service` and `worker-service`, which are separate projects. The next step puts one appointment in.
 
-## Step 9: Shut down
+## Step 9: Book a first appointment
+
+Open a new terminal in the project folder and run the following. It requires `jq`. If you chose another Keycloak port in step 3, use it here.
+
+```sh
+KEYCLOAK_URL=http://localhost:8180 patient-administration-system-with-rust/demo-appointment.sh
+```
+
+The script creates one free slot a week from today, books it for the `patient` test user, and records the identity check that the patient pages require. Reload the page: `patient` sees the booking under **My appointments**, and `admin` sees it under **Appointments** and **Schedule**. The [first-appointment tutorial](repo:docs/tutorials/first-appointment.md) explains each call.
+
+## Step 10: Shut down
 
 Press `Ctrl` and `C` in each terminal to stop the programs, then stop the supporting services:
 
