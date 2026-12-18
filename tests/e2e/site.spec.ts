@@ -170,6 +170,31 @@ test("the theme picker swaps the stylesheet, breaks no policy and is remembered"
   expect(problems).toEqual([]);
 });
 
+test("the homepage's theme list offers both NHS Wales DHCW themes, and choosing each applies it", async ({ page }) => {
+  const problems: string[] = [];
+  page.on("console", (message) => {
+    if (message.type() === "error") problems.push(message.text());
+  });
+  const slug = "united-kingdom-national-health-service-wales-dhcw-design-system";
+  await page.goto("/");
+  const seen: string[] = [];
+  for (const [name, theme] of [
+    ["NHS Wales DHCW Light", slug],
+    ["NHS Wales DHCW Dark", `${slug}-dark`],
+  ] as const) {
+    await page.getByRole("button", { name: "Theme" }).click();
+    const loaded = page.waitForResponse((response) => response.url().endsWith(`/themes/${theme}.css`));
+    await page.getByRole("option", { name, exact: true }).click();
+    expect((await loaded).status()).toBe(200);
+    await expect(page.locator("html")).toHaveAttribute("data-theme", theme);
+    await expect
+      .poll(() => page.evaluate(() => getComputedStyle(document.body).backgroundColor))
+      .not.toBe(seen.at(-1) ?? "");
+    seen.push(await page.evaluate(() => getComputedStyle(document.body).backgroundColor));
+  }
+  expect(problems).toEqual([]);
+});
+
 test("the theme choice is kept in local storage and a cookie, and only once it is made", async ({ page, context }) => {
   await page.goto("/");
   const kept = async () => ({
@@ -199,15 +224,24 @@ test("every page's footer links to the privacy page, in its own language", async
   }
 });
 
-test("all 65 themes are published", () => {
-  expect(readdirSync("build/themes").filter((file) => file.endsWith(".css"))).toHaveLength(65);
+// The theme package can be ahead of the picker bar's list: 0.16.0 has seven themes picker bar 0.12.0 does not offer.
+test("the theme menu offers 67 themes, and all 74 in the package are published", async ({ page }) => {
+  expect(readdirSync("build/themes").filter((file) => file.endsWith(".css"))).toHaveLength(74);
+  await page.goto("/");
+  await page.getByRole("button", { name: "Theme" }).click();
+  await expect(page.getByRole("listbox").getByRole("option")).toHaveCount(67);
 });
 
-// Slow, so it runs on request: THEME_SWEEP=1 pnpm exec playwright test -g "every theme".
+// Slow, so it runs on request: THEME_SWEEP=1 pnpm exec playwright test -g "every theme". Any value but 1 keeps only
+// the themes whose file name contains it: THEME_SWEEP=dhcw.
 test("every theme passes axe on eight pages", async ({ page }) => {
   test.skip(!process.env.THEME_SWEEP);
   test.setTimeout(40 * 60_000);
-  const themes = readdirSync("build/themes").map((file) => file.replace(/\.css$/, ""));
+  const only = process.env.THEME_SWEEP === "1" ? "" : (process.env.THEME_SWEEP ?? "");
+  const themes = readdirSync("build/themes")
+    .map((file) => file.replace(/\.css$/, ""))
+    .filter((name) => name.includes(only));
+  expect(themes.length).toBeGreaterThan(0);
   const failures: string[] = [];
   await page.goto("/");
   for (const theme of themes) {

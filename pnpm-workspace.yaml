@@ -2,3 +2,6 @@ allowBuilds:
   esbuild: true
 # Refuse any package version published less than a day ago (value in minutes), as the main repository does.
 minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  # Our own design system, taken as soon as it is published. A standing exception approved by the owner, 2026-12-18.
+  - "@lilydesignsystem/*"
