@@ -27,7 +27,7 @@ introduction: 未读信件和闲置号源会耗费医院的时间，并延误诊
 
 ### 开发者
 
-公开的源代码、书面规格说明和 {{count:Rust test functions (server, front-end, migrations)}} 个 Rust 测试。[打开教程](topic:tutorial)。
+公开的源代码、书面规格说明和 {{count:Rust test functions}} 个 Rust 测试。[打开教程](topic:tutorial)。
 
 ## 提醒流程
 

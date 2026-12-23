@@ -1,18 +1,18 @@
 {
-  "retrievedOn": "2026-11-04",
+  "retrievedOn": "2026-12-23",
   "measures": {
-    "Rust test functions (server, front-end, migrations)": 1053,
-    "of which #[ignore]d (need PostgreSQL)": 401,
-    "Server route registrations": 298,
-    "Migrations": 57,
-    "UI page routes": 13,
-    "UI unit test files": 22,
-    "UI browser spec files": 14,
-    "UI locale catalogues": 10,
-    "Functional requirements": 196,
-    "Non-functional requirements": 27,
-    "Requirements marked not yet tested or not yet built": 5,
-    "Tasks done": 147,
-    "Tasks open": 37
+    "Rust test functions (server, domain, HL7 v2 codec, migrations, front-end)": 2084,
+    "of which #[ignore]d (need PostgreSQL)": 865,
+    "Server route registrations": 358,
+    "Migrations": 104,
+    "UI page routes": 20,
+    "UI unit test files": 33,
+    "UI browser spec files": 28,
+    "UI locale catalogues": 52,
+    "Functional requirements": 274,
+    "Non-functional requirements": 51,
+    "Requirements marked not yet tested or not yet built": 7,
+    "Tasks done": 446,
+    "Tasks open": 72
   }
 }

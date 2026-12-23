@@ -27,7 +27,7 @@ introduction: تكلّف الرسائل غير المقروءة والمواعي
 
 ### المطورون
 
-شيفرة مصدرية عامة، ومواصفات مكتوبة، و{{count:Rust test functions (server, front-end, migrations)}} اختبارًا بلغة Rust. [فتح الدليل التعليمي](topic:tutorial).
+شيفرة مصدرية عامة، ومواصفات مكتوبة، و{{count:Rust test functions}} اختبارًا بلغة Rust. [فتح الدليل التعليمي](topic:tutorial).
 
 ## آلية التذكير
 

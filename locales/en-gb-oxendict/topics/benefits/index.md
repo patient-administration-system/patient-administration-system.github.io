@@ -13,7 +13,7 @@ This page lists intended benefits. The system has not been used with real patien
 
 ### Language choice
 
-Reminders are sent in English or Welsh. The staff and patient screens are available in ten languages.
+Reminders are sent in 21 languages, and the staff and patient screens are available in the same ones.
 
 ### Replies update the booking
 

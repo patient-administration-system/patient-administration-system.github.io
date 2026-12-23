@@ -26,7 +26,7 @@ Waiting list visibility, reuse of released slots, and access reporting that does
 
 ### Developers
 
-Public source code, a written specification and {{count:Rust test functions (server, front-end, migrations)}} Rust tests. [Open the tutorial](topic:tutorial).
+Public source code, a written specification and {{count:Rust test functions}} Rust tests. [Open the tutorial](topic:tutorial).
 
 ## Reminder process
 

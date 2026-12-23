@@ -27,7 +27,7 @@ introduction: बिना पढ़े पत्रों और खाली �
 
 ### डेवलपर
 
-सार्वजनिक सोर्स कोड, लिखित विनिर्देश और {{count:Rust test functions (server, front-end, migrations)}} Rust परीक्षण। [ट्यूटोरियल खोलें](topic:tutorial)।
+सार्वजनिक सोर्स कोड, लिखित विनिर्देश और {{count:Rust test functions}} Rust परीक्षण। [ट्यूटोरियल खोलें](topic:tutorial)।
 
 ## रिमाइंडर की प्रक्रिया
 

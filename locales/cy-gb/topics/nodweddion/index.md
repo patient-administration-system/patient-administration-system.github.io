@@ -12,7 +12,7 @@ Mae'r system yn gofalu am ochr weinyddol gofal. Nid yw'n dal diagnosisau, presgr
 
 ### Nodiadau atgoffa sy'n uwchgyfeirio
 
-Nodiadau atgoffa ar 7 diwrnod, 4 diwrnod, 3 diwrnod a 24 awr, drwy neges destun, WhatsApp, e-bost neu'r porth, yn Saesneg neu yn Gymraeg.
+Nodiadau atgoffa ar 7 diwrnod, 4 diwrnod, 3 diwrnod a 24 awr, drwy neges destun, WhatsApp, e-bost neu'r porth, mewn 21 iaith.
 
 ### Atebion dwy ffordd
 
@@ -70,7 +70,7 @@ Gwiriadau WCAG 2.2 AA ar bob newid, gyda phrofion bysellfwrdd ac ail-lifo 320 pi
 
 ### Ieithoedd
 
-Deg iaith yn y rhyngwyneb. Drafftiau cyntaf yw'r cyfieithiadau, yn aros am adolygiad gan siaradwyr rhugl.
+21 iaith, ar gyfer y sgriniau a'r negeseuon i gleifion. Drafftiau cyntaf yw'r cyfieithiadau, yn aros am adolygiad gan siaradwyr rhugl.
 
 ### Integreiddio
 

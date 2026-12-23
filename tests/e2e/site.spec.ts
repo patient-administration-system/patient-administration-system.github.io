@@ -224,12 +224,12 @@ test("every page's footer links to the privacy page, in its own language", async
   }
 });
 
-// The theme package can be ahead of the picker bar's list: 0.16.0 has seven themes picker bar 0.12.0 does not offer.
-test("the theme menu offers 67 themes, and all 74 in the package are published", async ({ page }) => {
+// The theme package can be ahead of the picker bar's list, so the two are counted apart.
+test("the theme menu offers 74 themes, and all 74 in the package are published", async ({ page }) => {
   expect(readdirSync("build/themes").filter((file) => file.endsWith(".css"))).toHaveLength(74);
   await page.goto("/");
   await page.getByRole("button", { name: "Theme" }).click();
-  await expect(page.getByRole("listbox").getByRole("option")).toHaveCount(67);
+  await expect(page.getByRole("listbox").getByRole("option")).toHaveCount(74);
 });
 
 // Slow, so it runs on request: THEME_SWEEP=1 pnpm exec playwright test -g "every theme". Any value but 1 keeps only

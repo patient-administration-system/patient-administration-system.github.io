@@ -56,7 +56,7 @@
         class="site-pickers"
         role="group"
         aria-label={m.preferences}
-        labels={m.picker}
+        messages={m.picker}
         {links}
         searchProps={{ action: localePath(locale, "search"), navigate: (href: string) => goto(href) }}
         themesUrl="/themes/"

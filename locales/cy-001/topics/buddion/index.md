@@ -14,7 +14,7 @@ Mae'r dudalen hon yn rhestru'r buddion arfaethedig. Nid yw'r system wedi'i defny
 
 ### Dewis iaith
 
-Anfonir nodiadau atgoffa yn Saesneg neu yn Gymraeg. Mae sgriniau staff a chleifion ar gael mewn deg iaith.
+Anfonir nodiadau atgoffa mewn 21 iaith, ac mae sgriniau staff a chleifion ar gael yn yr un ieithoedd.
 
 ### Atebion yn diweddaru'r archeb
 

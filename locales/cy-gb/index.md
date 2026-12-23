@@ -27,7 +27,7 @@ Gwelededd rhestrau aros, ailddefnyddio apwyntiadau a ryddhawyd, ac adrodd ar fyn
 
 ### Datblygwyr
 
-Cod ffynhonnell cyhoeddus, manyleb ysgrifenedig a {{count:Rust test functions (server, front-end, migrations)}} o brofion Rust. [Agor y tiwtorial](topic:tutorial).
+Cod ffynhonnell cyhoeddus, manyleb ysgrifenedig a {{count:Rust test functions}} o brofion Rust. [Agor y tiwtorial](topic:tutorial).
 
 ## Y broses atgoffa
 

@@ -11,7 +11,7 @@ The system looks after the administrative side of care. It holds no diagnoses, p
 
 ### Escalating reminders
 
-Reminders at 7 days, 4 days, 3 days and 24 hours, by text, WhatsApp, email or the portal, in English or Welsh.
+Reminders at 7 days, 4 days, 3 days and 24 hours, by text, WhatsApp, email or the portal, in 21 languages.
 
 ### Two-way replies
 
@@ -69,7 +69,7 @@ WCAG 2.2 AA checks on every change, with keyboard and 320-pixel reflow tests.
 
 ### Languages
 
-Ten languages in the interface. The translations are first drafts awaiting review by fluent speakers.
+21 languages, for the screens and for the messages to patients. The translations are first drafts awaiting review by fluent speakers.
 
 ### Integration
 
